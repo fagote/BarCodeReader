@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 
 # Carregar imagem 
-img = cv2.imread('barcode2.jpg')
+img = cv2.imread('images/barcode2.jpg')
 
 # Converter para tons de cinza
 gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
